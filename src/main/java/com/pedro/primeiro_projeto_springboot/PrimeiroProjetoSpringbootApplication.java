@@ -1,9 +1,12 @@
 package com.pedro.primeiro_projeto_springboot;
 
+import controller.PrimeiroController;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.context.annotation.ComponentScan;
 
 @SpringBootApplication
+@ComponentScan(basePackageClasses = PrimeiroController.class)
 public class PrimeiroProjetoSpringbootApplication {
 
 	public static void main(String[] args) {
